@@ -4,6 +4,9 @@ type T = Record<Lang, string>;
 
 /** Strings for the privacy link, account deletion, WhatsApp share and wrong-email reports. */
 export const accountStrings: Record<string, T> = {
+  progressTitle: { en: "Your progress", hi: "आपकी प्रगति", kn: "ನಿಮ್ಮ ಪ್ರಗತಿ" },
+  progressPoints: { en: "points since your first score", hi: "अंक, पहले स्कोर के बाद से", kn: "ಅಂಕಗಳು, ಮೊದಲ ಸ್ಕೋರ್‌ನಿಂದ" },
+  progressSame: { en: "same as your first score", hi: "पहले स्कोर जितना ही", kn: "ಮೊದಲ ಸ್ಕೋರ್‌ನಷ್ಟೇ" },
   privacy: { en: "Privacy", hi: "गोपनीयता", kn: "ಗೋಪ್ಯತೆ" },
   deleteTitle: { en: "Delete my account", hi: "मेरा खाता हटाएँ", kn: "ನನ್ನ ಖಾತೆಯನ್ನು ಅಳಿಸಿ" },
   deleteLede: {

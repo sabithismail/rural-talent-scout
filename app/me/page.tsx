@@ -5,6 +5,7 @@ import { supabase } from "@/lib/supabase";
 import { useI18n } from "@/lib/i18n";
 import { useAuth } from "@/lib/useAuth";
 import type { Submission } from "@/lib/types";
+import ProgressChart from "@/components/ProgressChart";
 import { whatsappUrl, proofUrl } from "@/lib/share";
 
 export default function MySubmissions() {
@@ -77,6 +78,7 @@ export default function MySubmissions() {
           {notifs.some((n) => !n.read_at) && <p><button className="link-btn" onClick={markRead}>{t("notifMarkRead")}</button></p>}
         </div>
       )}
+      <ProgressChart rows={rows} />
       {rows.length === 0 && <p className="muted">{t("noResults")}</p>}
       {rows.map((r) => (
         <div className="card" key={r.id}>
