@@ -1,6 +1,6 @@
 import type { Lang } from "./i18n";
 
-/** About page copy. Text between `backticks` is rendered as code. Each step is [bold lead, rest]. */
+/** About page copy. Text between the `backticks` is rendered as code. Each step is [bold lead, rest]. */
 export type AboutCopy = {
   title: string; intro: string;
   whatH: string; whatP: string; whyH: string; whyP: string;
