@@ -9,7 +9,7 @@ const scoringOrigin = (() => {
   try { return new URL(process.env.NEXT_PUBLIC_SCORING_URL || "http://localhost:8080").origin; } catch { return "http://localhost:8080"; }
 })();
 
-// Content-Security-Policy: only this site, Supabase and the scoring service may be contacted.
+// Content-Security-Policy: only for this site, Supabase and the scoring service may be contacted.
 // 'unsafe-inline' is needed for Next.js inline bootstrap scripts and styles (no nonce setup).
 const csp = [
   "default-src 'self'",
