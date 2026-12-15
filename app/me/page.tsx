@@ -6,6 +6,7 @@ import { useI18n } from "@/lib/i18n";
 import { useAuth } from "@/lib/useAuth";
 import type { Submission } from "@/lib/types";
 import ProgressChart from "@/components/ProgressChart";
+import PeerChart from "@/components/PeerChart";
 import { whatsappUrl, proofUrl } from "@/lib/share";
 
 export default function MySubmissions() {
@@ -79,6 +80,7 @@ export default function MySubmissions() {
         </div>
       )}
       <ProgressChart rows={rows} />
+      <PeerChart rows={rows} />
       {rows.length === 0 && <p className="muted">{t("noResults")}</p>}
       {rows.map((r) => (
         <div className="card" key={r.id}>

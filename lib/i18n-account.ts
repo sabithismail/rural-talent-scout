@@ -4,6 +4,12 @@ type T = Record<Lang, string>;
 
 /** Strings for the privacy link, account deletion, WhatsApp share and wrong-email reports. */
 export const accountStrings: Record<string, T> = {
+  peerTitle: { en: "How you compare", hi: "आप कैसे तुलना में हैं", kn: "ನೀವು ಹೇಗಿದ್ದೀರಿ" },
+  peerAhead: { en: "You are ahead of {n}% of players", hi: "आप {n}% खिलाड़ियों से आगे हैं", kn: "ನೀವು {n}% ಆಟಗಾರರಿಗಿಂತ ಮುಂದಿದ್ದೀರಿ" },
+  peerOf: { en: "in your group ({n} players)", hi: "आपके समूह में ({n} खिलाड़ी)", kn: "ನಿಮ್ಮ ಗುಂಪಿನಲ್ಲಿ ({n} ಆಟಗಾರರು)" },
+  peerYou: { en: "You", hi: "आप", kn: "ನೀವು" },
+  peerNotEnough: { en: "Not enough players in your group yet. This chart appears when 5 or more have a score.", hi: "आपके समूह में अभी पर्याप्त खिलाड़ी नहीं हैं। 5 या अधिक के स्कोर होने पर यह चार्ट दिखेगा।", kn: "ನಿಮ್ಮ ಗುಂಪಿನಲ್ಲಿ ಇನ್ನೂ ಸಾಕಷ್ಟು ಆಟಗಾರರಿಲ್ಲ. 5 ಅಥವಾ ಹೆಚ್ಚು ಜನರ ಸ್ಕೋರ್ ಇದ್ದಾಗ ಈ ಚಾರ್ಟ್ ಕಾಣುತ್ತದೆ." },
+  peerNote: { en: "Same sport, gender and age group. Only counts are shown, never names.", hi: "वही खेल, लिंग और आयु समूह। केवल संख्या दिखती है, नाम कभी नहीं।", kn: "ಅದೇ ಕ್ರೀಡೆ, ಲಿಂಗ ಮತ್ತು ವಯಸ್ಸಿನ ಗುಂಪು. ಸಂಖ್ಯೆಗಳು ಮಾತ್ರ, ಹೆಸರುಗಳಲ್ಲ." },
   progressTitle: { en: "Your progress", hi: "आपकी प्रगति", kn: "ನಿಮ್ಮ ಪ್ರಗತಿ" },
   progressPoints: { en: "points since your first score", hi: "अंक, पहले स्कोर के बाद से", kn: "ಅಂಕಗಳು, ಮೊದಲ ಸ್ಕೋರ್‌ನಿಂದ" },
   progressSame: { en: "same as your first score", hi: "पहले स्कोर जितना ही", kn: "ಮೊದಲ ಸ್ಕೋರ್‌ನಷ್ಟೇ" },
